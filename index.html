@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Kasir Ayam</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>KASIR AYAM</h1>
+
+<h2>Tambah Ayam</h2>
+
+<input id="nama" placeholder="Nama Ayam">
+<input id="harga" type="number" placeholder="Harga">
+<input id="stok" type="number" placeholder="Stok">
+
+<button onclick="tambah()">Tambah</button>
+
+<h2>Data Ayam</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Nama</th>
+<th>Harga</th>
+<th>Stok</th>
+<th>Jumlah</th>
+<th>Aksi</th>
+</tr>
+
+</thead>
+
+<tbody id="dataAyam"></tbody>
+
+</table>
+
+<h2>Total Belanja</h2>
+
+<h3 id="totalBelanja">Rp 0</h3>
+
+<button onclick="resetTransaksi()">Reset Transaksi</button>
+
+<h2>Riwayat Transaksi</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Ayam</th>
+<th>Harga</th>
+<th>Jumlah</th>
+<th>Total</th>
+<th>Tanggal</th>
+</tr>
+
+</thead>
+
+<tbody id="dataTransaksi"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
